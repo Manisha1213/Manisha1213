@@ -20,8 +20,7 @@ I'm Manisha Reddy Aspiring .NET Developer passionate about building full-stack w
 
 ### Projects
 
-- **Enquiry Management System** – Full-stack application with enquiry management and AI-powered features.
-
+- **Enquiry Management System** – A full-stack web application designed to manage customer enquiries efficiently, featuring CRUD operations, search, status management, validation and AI-powered enquiry classification, summaries and suggested replies.
 ### Connect with Me
 
 - GitHub: [https://github.com/Manisha1213](https://github.com/Manisha1213)
